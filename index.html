@@ -1,4 +1,12 @@
-
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>لمسة قهوة</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 <div class="site">
 
   <header class="header">
@@ -120,8 +128,8 @@
   </div>
 </section>
 
-    <form>
-      <label for="fullname">الاسم الكامل</label>
+    
+      <form onsubmit="event.preventDefault(); alert('تم إدخال البيانات بنجاح! هذه واجهة تجريبية');">
       <input type="text" id="fullname" placeholder="أدخل اسمك الكامل" required>
 
       <label for="signup-email">البريد الإلكتروني</label>
@@ -134,8 +142,7 @@
       <input type="tel" id="phone" placeholder="أدخل رقم هاتفك">
 
       <button type="submit">إنشاء الحساب</button>
-    <form onsubmit="event.preventDefault(); alert('تم إدخال البيانات بنجاح! هذه واجهة تجريبية');">
-
+</form>
     <p class="login-link">
       لديك حساب بالفعل؟
       <a href="#login">تسجيل الدخول</a>
@@ -148,3 +155,7 @@
   </footer>
 
 </div>
+<script src="script.js"></script>
+</div>
+</body>
+</html>
